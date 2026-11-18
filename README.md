@@ -13,6 +13,10 @@
 Zhu X, Han Q, Xia L, Shang J, Yan X. "Efficacy of two hemodialyses in patients with chronic renal failure complicated by massive intracerebral hemorrhage". *Annals of Clinical and Translational Neurology* 2023; 10(7): 1186–1199.
 DOI: [10.1002/acn3.51800](https://doi.org/10.1002/acn3.51800) · Europe PMC: [PMC10351664](https://europepmc.org/article/PMC/PMC10351664)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 A randomized comparison of continuous veno-venous hemofiltration (CVVH) and intermittent hemodialysis (IHD), 30 analysed patients per group. Figures 2–7 are box plots with one dot per patient and day:
@@ -175,7 +179,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Funding statement). "This work was funded by Excellent Teaching Team of “Qinglan Project”; Xuzhou National Clinical Key Specialty Cultivation Project grant 2018ZK004; Jiangsu Provincial Commission of Health and Family Planning 10.13039/501100010854 grant LGY2019085; The Excellent Young and Middle‐Aged Talents Project of the affiliated hospital of Xuzhou Medical University grant 2019128009; National Keypoint Research and Invention Program grant 2020YFC1512704; Xuzhou Medical Leading Talent Training Project grant XWRCHT20210026."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
