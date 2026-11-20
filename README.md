@@ -71,6 +71,22 @@ Figure 5, first, second and last dot of each column (`compare.csv` has all 240, 
 <tr><td>IHD, day14</td><td>30</td><td>269</td><td>26.2199</td><td>26.2194</td><td>4.87e-04</td></tr>
 </table>
 
+## Figure overlays
+
+Red ring: a published dot the generator reproduces. Black `+`: the generated value, at the dot's own x position. Grey ring: a dot that is not reproduced (`python make_overlays.py`).
+
+![Figure 5: 120 of 240 dots reproduced](overlays/figure_5_overlay.png)
+Figure 5 of Zhu et al. 2023 (CC BY-NC-ND 4.0), with markers added.
+
+![Figure 6: 60 of 120 dots reproduced](overlays/figure_6_overlay.png)
+Figure 6 of Zhu et al. 2023 (CC BY-NC-ND 4.0), with markers added.
+
+![Figure 7: 60 of 120 dots reproduced](overlays/figure_7_overlay.png)
+Figure 7 of Zhu et al. 2023 (CC BY-NC-ND 4.0), with markers added.
+
+![Figure 5, CVVH day 7, close-up](overlays/figure_5_zoom_cvvh_day7.png)
+Close-up of Figure 5 of Zhu et al. 2023 (CC BY-NC-ND 4.0), with markers added.
+
 ## Supporting observations (`python checks.py`)
 
 1. **Reading the PDF.** 960 dots in 32 columns of 30 are read from Figures 2–7. Largest tick residual of the axis calibration: 0.00091 axis units. Within a panel row, ticks 10 (or 5) units apart differ in spacing by up to 0.010 pt.
@@ -164,6 +180,7 @@ cover the rest of the reproduction.
 | `replay.py`, `replay.R` | regenerate the 240 dots (NumPy only; R); `replay.py` writes `compare.csv` |
 | `compare.csv` | published, generated (exact) and difference for each dot, with its stream position |
 | `checks.py` | the supporting observations (needs SciPy) |
+| `make_overlays.py`, `overlays/` | the figure overlays above (PyMuPDF, matplotlib; reads `compare.csv` and `sources/10.1002--acn3.51800.pdf`) |
 | `screen/` | input and output of the independent `rngdetect screen` |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, `replay.R`, and the `compare.csv` they write |
 
@@ -175,6 +192,7 @@ python replay.py
 python checks.py
 Rscript replay.R
 python extract_figure_points.py   # optional: rebuilds the CSV from sources/10.1002--acn3.51800.pdf
+python make_overlays.py           # optional: redraws overlays/ (needs the same PDF)
 cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 

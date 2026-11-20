@@ -1,3 +1,4 @@
 numpy
 scipy
-pymupdf  # only for extract_figure_points.py
+pymupdf     # extract_figure_points.py, make_overlays.py
+matplotlib  # make_overlays.py
